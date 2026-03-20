@@ -1,0 +1,121 @@
+CSS
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+}
+h1 {
+    color: #000;
+    margin: 10px 0;
+    font-size: 32px;
+    text-align: center;
+}
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 10px;
+    border: 2px solid #000;
+}
+table {
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+td {
+    padding: 5px;
+    width: 55px;
+    height: 55px;
+    border: 1px solid #000;
+}
+
+
+h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+
+h4 {
+    margin: 0;
+    font-size: 9px;
+}
+
+
+h5 {
+    margin-left: 6px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 8px;
+}
+
+
+h6 {
+    margin: 0;
+    font-size: 22px;
+}
+
+
+.vazio {
+    border: 0px solid rgb(255, 255, 255);
+    background-color: white;
+}
+
+
+.verde {
+    background-color: #a1d344;
+    border: 1px solid #000;    
+}
+.laranja {
+    background-color: #f1b200;
+    border: 1px solid #000;  
+}
+
+
+.amarelo {
+    background-color: #eada00;
+    border: 1px solid #000;  
+}
+
+
+.rosa {
+    background-color: #eb8e8e;
+    border: 1px solid #000;
+}
+
+
+.azulesc {
+    background-color: #3d9ee3;
+    border: 1px solid #000;    
+}
+
+
+.azulcla {
+    background-color: #70cbeb;
+    border: 1px solid #000;  
+}
+
+
+.petroleo {
+    background-color: #4db6ac;
+    border: 1px solid #000;  
+}
+
+
+.cinza {
+    background-color: #a6bdc5;
+    border: 1px solid #000;
+}
+.ciano {
+    background-color: #90e3e9;
+    border: 1px solid #000;  
+}
+
+
+.roxo {
+    background-color: #dcadd6;
+    border: 1px solid #000;    
+}
